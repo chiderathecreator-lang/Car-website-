@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>JUSTROYAL AUTOMOBILES — Luxury Vehicles, Curated for Royalty</title>
+<meta name="description" content="JUSTROYAL INTERNATIONAL — RC 8160114. A premium automobile brand for brand-new, foreign-used and locally-used luxury vehicles. Driven by excellence, committed to your satisfaction.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0B0C;
+  --ink-2:#151517;
+  --cream:#F5F1E8;
+  --paper:#FBFAF6;
+  --white:#FFFFFF;
+  --gold:#C7A45D;
+  --gold-2:#E7CC8F;
+  --muted:#8E8A80;
+  --muted-2:#BBB5A8;
+  --line:rgba(199,164,93,.22);
+  --line-dark:rgba(255,255,255,.12);
+  --green:#1FA855;
+  --red:#B42318;
+  --shadow:0 28px 90px rgba(0,0,0,.28);
+  --shadow-soft:0 24px 70px rgba(11,11,12,.10);
+  --radius:26px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+button{cursor:pointer}
+section{scroll-margin-top:96px}
+::selection{background:var(--gold);color:#111}
+.wrap{width:min(1320px,92%);margin-inline:auto}
+.serif{font-family:"Playfair Display",serif}
+.eyebrow{display:inline-flex;align-items:center;gap:.65rem;color:var(--gold);font-size:.72rem;font-weight:900;letter-spacing:.28em;text-transform:uppercase}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;border:0;border-radius:999px;padding:1rem 1.45rem;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;transition:.3s cubic-bezier(.22,1,.36,1);white-space:nowrap}
+.btn svg{transition:.3s}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#111;box-shadow:0 16px 42px rgba(199,164,93,.28)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 22px 58px rgba(199,164,93,.36)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000;transform:translateY(-3px)}
+.btn-light{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(14px)}
+.btn-light:hover{background:rgba(255,255,255,.18);transform:translateY(-3px)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid rgba(11,11,12,.22)}
+.btn-line:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:#178c47;transform:translateY(-3px)}
+.btn-sm{padding:.72rem 1.05rem;font-size:.67rem}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* HEADER */
+.header{position:fixed;inset:0 0 auto;z-index:80;color:#fff;transition:.35s}
+.header.scrolled,.header.menu-open{background:rgba(11,11,12,.88);backdrop-filter:blur(20px);box-shadow:0 14px 60px rgba(0,0,0,.18)}
+.navbar{height:88px;display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
+.logo{display:flex;align-items:center;gap:.85rem;min-width:0}
+.logo-mark{width:58px;height:58px;border-radius:17px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.24);box-shadow:0 12px 36px rgba(0,0,0,.24);flex:0 0 58px}
+.logo-mark img{width:100%;height:172%;object-fit:cover;object-position:top center}
+.logo-text{line-height:1.08;white-space:nowrap}
+.logo-text b{display:block;font-size:1rem;font-weight:900;letter-spacing:.18em}
+.logo-text span{display:block;margin-top:.16rem;font-size:.55rem;font-weight:800;letter-spacing:.29em;text-transform:uppercase;color:rgba(255,255,255,.70)}
+.navlinks{display:flex;align-items:center;gap:2.25rem}
+.navlinks a{position:relative;font-size:.72rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.84)}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:-9px;width:0;height:2px;background:var(--gold);transition:.3s}
+.navlinks a:hover::after,.navlinks a.active::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.72rem}
+.call-mini{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:.78rem;letter-spacing:.04em;color:rgba(255,255,255,.9)}
+.menu-btn{display:none;width:46px;height:46px;border-radius:15px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-btn span{width:20px;height:2px;background:currentColor;border-radius:99px;transition:.25s}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-panel{display:none;position:fixed;top:88px;left:4%;right:4%;background:rgba(11,11,12,.94);backdrop-filter:blur(22px);border:1px solid var(--line-dark);border-radius:24px;padding:1rem;z-index:79;box-shadow:var(--shadow)}
+.mobile-panel.open{display:block;animation:panelIn .35s cubic-bezier(.22,1,.36,1)}
+@keyframes panelIn{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:none}}
+.mobile-panel a.navm{display:flex;justify-content:space-between;align-items:center;padding:1.05rem .75rem;color:#fff;border-bottom:1px solid rgba(255,255,255,.08);font-size:.82rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.mobile-panel .mobile-cta{display:flex;gap:.6rem;flex-wrap:wrap;padding:.9rem .45rem .35rem}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;background:#050505;color:#fff;overflow:hidden;display:grid;align-items:end}
+.hero-bg{position:absolute;inset:0}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 72% 35%,rgba(199,164,93,.20),transparent 30%),
+  linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.62) 44%,rgba(0,0,0,.14) 100%),
+  linear-gradient(to top,rgba(0,0,0,.88),rgba(0,0,0,.15) 58%,rgba(0,0,0,.45));
+}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.95) contrast(1.04);transform:scale(1.08);animation:heroMove 10s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes heroMove{to{transform:scale(1.01)}}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 390px;gap:3rem;align-items:end;padding:154px 0 46px}
+.hero-copy{padding-bottom:86px}
+.hero-kicker{display:inline-flex;align-items:center;gap:.75rem;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);backdrop-filter:blur(18px);border-radius:999px;padding:.52rem 1rem;font-size:.66rem;font-weight:900;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.86);margin-bottom:1.5rem}
+.hero-kicker i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(199,164,93,.12)}
+.hero h1{font-size:clamp(3.1rem,8.4vw,8.2rem);font-weight:900;letter-spacing:-.065em;line-height:.88;text-transform:uppercase;max-width:930px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:block;transform:translateY(110%);animation:titleUp 1s cubic-bezier(.22,1,.36,1) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.12s;color:var(--gold)}
+.hero h1 .line:nth-child(3) span{animation-delay:.24s}
+@keyframes titleUp{to{transform:none}}
+.hero-sub{max-width:620px;margin-top:1.55rem;color:rgba(255,255,255,.78);font-size:1.08rem;font-weight:500}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.15rem}
+.hero-aside{align-self:stretch;display:flex;flex-direction:column;justify-content:end;gap:1rem}
+.hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(22px);border-radius:28px;padding:1.35rem;box-shadow:0 22px 70px rgba(0,0,0,.24)}
+.hero-card small{display:block;color:var(--gold);font-size:.65rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;margin-bottom:.7rem}
+.hero-card h3{font-size:1.05rem;letter-spacing:.02em}
+.hero-card p{margin-top:.35rem;color:rgba(255,255,255,.64);font-size:.86rem;font-weight:500}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.hero-stat{background:rgba(10,10,10,.55);backdrop-filter:blur(16px);padding:1.05rem .85rem}
+.hero-stat b{display:block;font-size:1.35rem;color:#fff}
+.hero-stat span{display:block;color:rgba(255,255,255,.58);font-size:.62rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.scroll-cue{position:absolute;left:50%;bottom:25px;z-index:3;transform:translateX(-50%);display:flex;align-items:center;gap:.8rem;color:rgba(255,255,255,.55);font-size:.64rem;font-weight:900;letter-spacing:.25em;text-transform:uppercase}
+.scroll-cue i{width:1px;height:42px;background:linear-gradient(var(--gold),transparent);animation:pulseLine 1.8s infinite}
+@keyframes pulseLine{50%{opacity:.35;height:24px}}
+
+/* TRUST STRIP */
+.marquee{background:#080808;color:#fff;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);overflow:hidden}
+.marquee-track{display:flex;gap:3rem;white-space:nowrap;padding:1rem 0;animation:marquee 28s linear infinite}
+.marquee-track span{display:inline-flex;align-items:center;gap:.85rem;font-size:.72rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.marquee-track span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+.sec{padding:112px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.65rem}
+.sec-title{font-size:clamp(2.15rem,4.7vw,4.9rem);font-weight:900;letter-spacing:-.07em;line-height:.96;text-transform:uppercase;margin-top:.8rem}
+.sec-head p{max-width:520px;color:#6F6A60;font-weight:600}
+
+/* INVENTORY */
+.inventory{background:var(--paper)}
+.filters{position:sticky;top:92px;z-index:10;background:rgba(251,250,246,.82);backdrop-filter:blur(18px);border:1px solid rgba(199,164,93,.20);box-shadow:0 18px 50px rgba(11,11,12,.08);border-radius:28px;padding:1rem;margin-bottom:2rem}
+.filters-grid{display:grid;grid-template-columns:1.4fr .9fr .9fr .9fr .9fr auto;gap:.75rem;align-items:end}
+.field label{display:block;font-size:.62rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:#7C7568;margin-bottom:.45rem}
+.field input,.field select,.field textarea{width:100%;border:1px solid rgba(11,11,12,.10);background:#fff;border-radius:16px;padding:.86rem .95rem;font-size:.9rem;font-weight:700;color:var(--ink);outline:none;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(199,164,93,.16)}
+.inventory-topline{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:1.2rem;color:#746E63;font-size:.78rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.vehicle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.vehicle{position:relative;background:#fff;border:1px solid rgba(11,11,12,.08);border-radius:30px;overflow:hidden;box-shadow:0 14px 52px rgba(11,11,12,.08);transition:.45s cubic-bezier(.22,1,.36,1)}
+.vehicle:hover{transform:translateY(-8px);box-shadow:0 32px 85px rgba(11,11,12,.16)}
+.vehicle-media{position:relative;aspect-ratio:16/10.5;overflow:hidden;background:#ddd}
+.vehicle-media img{width:100%;height:100%;object-fit:cover;transition:transform .85s cubic-bezier(.22,1,.36,1)}
+.vehicle:hover .vehicle-media img{transform:scale(1.06)}
+.vehicle-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),transparent 54%)}
+.badges{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;gap:.5rem;z-index:2}
+.badge{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:.43rem .72rem;font-size:.6rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.badge.gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#111}
+.badge.dark{background:rgba(0,0,0,.62);color:#fff;backdrop-filter:blur(12px)}
+.badge.sold{background:#111;color:#fff}
+.vehicle-name{position:absolute;left:20px;right:20px;bottom:16px;z-index:2;color:#fff}
+.vehicle-name small{display:block;font-size:.62rem;font-weight:900;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-2)}
+.vehicle-name h3{font-size:1.24rem;line-height:1.15;margin-top:.25rem}
+.vehicle-body{padding:1.25rem}
+.vehicle-specs{display:grid;grid-template-columns:repeat(3,1fr);gap:.65rem;margin-bottom:1rem}
+.vspec{background:#F6F3EC;border-radius:16px;padding:.74rem .65rem}
+.vspec small{display:block;font-size:.56rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#857D70}
+.vspec b{display:block;font-size:.78rem;margin-top:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vehicle-foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid rgba(11,11,12,.08);padding-top:1rem}
+.price small{display:block;color:#847D70;font-size:.57rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.price b{display:block;font-size:1.17rem;font-weight:900}
+.card-actions{display:flex;gap:.45rem}
+.icon-circle{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(11,11,12,.10);background:#fff;transition:.25s}
+.icon-circle:hover{background:var(--green);border-color:var(--green)}
+.icon-circle:hover svg{fill:#fff}
+.empty{display:none;text-align:center;background:#fff;border:1px dashed rgba(11,11,12,.18);border-radius:30px;padding:3.5rem 1rem}
+.empty h3{font-size:1.45rem}
+.empty p{color:#746E63;margin:.45rem 0 1.3rem}
+
+/* BRAND EXPERIENCE */
+.experience{background:#090909;color:#fff;position:relative;overflow:hidden}
+.experience::before{content:"";position:absolute;inset:auto -20% -38% auto;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(199,164,93,.22),transparent 68%)}
+.experience-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center;position:relative}
+.experience-image{position:relative;border-radius:34px;overflow:hidden;min-height:620px;box-shadow:var(--shadow)}
+.experience-image img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.experience-image::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.62),transparent 55%)}
+.experience-floating{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(18px);border-radius:24px;padding:1.25rem}
+.experience-floating b{font-size:1.2rem}
+.experience-floating p{color:rgba(255,255,255,.68);font-size:.9rem;margin-top:.25rem}
+.lux-list{display:grid;gap:1rem;margin-top:2.3rem}
+.lux-item{display:grid;grid-template-columns:58px 1fr;gap:1rem;align-items:start;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.045);border-radius:24px;padding:1.1rem}
+.lux-num{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#111;display:grid;place-items:center;font-weight:900}
+.lux-item h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em}
+.lux-item p{color:rgba(255,255,255,.62);font-weight:500;font-size:.92rem;margin-top:.22rem}
+
+/* PROCESS */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.process-card{background:#fff;border:1px solid rgba(11,11,12,.08);border-radius:28px;padding:1.45rem;min-height:250px;box-shadow:0 18px 55px rgba(11,11,12,.06);transition:.3s}
+.process-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-soft)}
+.process-card span{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:16px;background:#111;color:var(--gold);font-size:.8rem;font-weight:900;letter-spacing:.08em}
+.process-card h3{margin-top:2.4rem;font-size:1.1rem;text-transform:uppercase;letter-spacing:.04em}
+.process-card p{margin-top:.55rem;color:#706A60;font-size:.92rem;font-weight:500}
+
+/* ABOUT */
+.about{background:#fff;border-top:1px solid rgba(11,11,12,.08);border-bottom:1px solid rgba(11,11,12,.08)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-copy p{color:#5F5A52;font-size:1.05rem;font-weight:500;margin-top:1.25rem}
+.quote{margin-top:1.8rem;border-left:3px solid var(--gold);padding:.25rem 0 .25rem 1.2rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.65rem;line-height:1.22;color:#181818}
+.pills{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.65rem}
+.pill{display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(11,11,12,.10);background:#F7F3EA;border-radius:999px;padding:.58rem .9rem;font-size:.7rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.pill i{font-style:normal;color:var(--gold)}
+.about-visual{position:relative}
+.about-photo{border-radius:34px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:var(--shadow-soft)}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.brand-card{position:absolute;left:-28px;bottom:28px;width:min(370px,86%);background:#111;color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:1rem}
+.brand-card img{width:82px;height:82px;object-fit:cover;object-position:top center;background:#fff;border-radius:18px}
+.brand-card b{display:block;letter-spacing:.14em}
+.brand-card span{display:block;margin-top:.2rem;color:rgba(255,255,255,.55);font-size:.64rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+
+/* BOOKING */
+.booking{background:linear-gradient(145deg,#0b0b0c,#181818);color:#fff;position:relative;overflow:hidden}
+.booking::before{content:"";position:absolute;inset:-20% auto auto -18%;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(199,164,93,.20),transparent 68%)}
+.booking-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:start;position:relative}
+.booking-card{background:#fff;color:var(--ink);border-radius:34px;padding:2rem;box-shadow:var(--shadow)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-grid .full{grid-column:1/-1}
+.field .err{display:none;color:var(--red);font-size:.73rem;font-weight:800;margin-top:.35rem}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:var(--red)}
+.field.bad .err{display:block}
+.booking-success{display:none;text-align:center;padding:1rem 0}
+.success-icon{width:76px;height:76px;border-radius:50%;background:#EAF8EF;color:var(--green);display:grid;place-items:center;font-size:2rem;font-weight:900;margin:0 auto 1rem}
+.booking-info{display:grid;gap:.8rem;margin-top:2rem}
+.booking-info div{display:flex;gap:.9rem;align-items:flex-start}
+.booking-info i{width:35px;height:35px;border-radius:50%;background:rgba(199,164,93,.15);color:var(--gold);display:grid;place-items:center;font-style:normal;font-weight:900;flex:0 0 35px}
+.booking-info p{color:rgba(255,255,255,.64);font-size:.93rem;font-weight:500}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.3rem;align-items:stretch}
+.contact-panel{background:#111;color:#fff;border-radius:34px;padding:2rem;min-height:420px;position:relative;overflow:hidden}
+.contact-panel::after{content:"";position:absolute;right:-130px;bottom:-130px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(199,164,93,.25),transparent 70%)}
+.contact-options{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem;position:relative;z-index:2}
+.contact-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:1.1rem;transition:.3s}
+.contact-tile:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.contact-tile svg{margin-bottom:.8rem}
+.contact-tile h3{font-size:.88rem;text-transform:uppercase;letter-spacing:.1em}
+.contact-tile p{color:rgba(255,255,255,.62);font-size:.85rem;margin-top:.3rem;word-break:break-word}
+.map-placeholder{background:#F5F1E8;border:1px solid rgba(11,11,12,.08);border-radius:34px;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;min-height:420px;position:relative;overflow:hidden}
+.map-placeholder::before{content:"";position:absolute;inset:24px;border:1px dashed rgba(11,11,12,.18);border-radius:26px}
+.map-pin{position:relative;z-index:2;width:68px;height:68px;border-radius:24px;background:#111;color:var(--gold);display:grid;place-items:center}
+.map-placeholder h3{position:relative;z-index:2;margin-top:auto;font-size:1.5rem}
+.map-placeholder p{position:relative;z-index:2;color:#706A60;font-weight:500;margin:.5rem 0 1rem}
+
+/* FOOTER */
+.footer{background:#070707;color:rgba(255,255,255,.66)}
+.footer-grid{display:grid;grid-template-columns:1.25fr .75fr .75fr .9fr;gap:2.2rem;padding:4.2rem 0 2.3rem}
+.footer-logo{display:flex;align-items:center;gap:.9rem;margin-bottom:1rem}
+.footer-logo img{width:66px;height:66px;border-radius:16px;object-fit:cover;object-position:top center;background:#fff}
+.footer-logo b{display:block;color:#fff;letter-spacing:.14em}
+.footer-logo span{font-size:.62rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
+.footer h4{color:#fff;font-size:.7rem;font-weight:900;letter-spacing:.24em;text-transform:uppercase;margin-bottom:1rem}
+.footer ul{list-style:none}
+.footer li{margin-bottom:.55rem;font-size:.9rem}
+.footer a:hover{color:var(--gold)}
+.socials{display:flex;gap:.6rem;margin-top:1.2rem}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.15);display:grid;place-items:center;transition:.25s}
+.socials a:hover{background:var(--gold);border-color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.10);padding:1.15rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;font-weight:700}
+
+/* MODAL */
+.overlay{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.76);backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;padding:4vh 4%}
+.overlay.open{display:flex}
+.modal{width:min(1120px,100%);max-height:92svh;overflow:auto;background:var(--paper);border-radius:34px;box-shadow:var(--shadow);position:relative;animation:modalIn .45s cubic-bezier(.22,1,.36,1)}
+@keyframes modalIn{from{opacity:0;transform:translateY(28px) scale(.98)}to{opacity:1;transform:none}}
+.modal-close{position:absolute;top:18px;right:18px;z-index:4;width:46px;height:46px;border-radius:50%;border:1px solid rgba(11,11,12,.12);background:rgba(255,255,255,.86);backdrop-filter:blur(12px);font-weight:900;font-size:1rem}
+.detail-grid{display:grid;grid-template-columns:1.12fr .88fr}
+.gallery{background:#111;padding:1rem;border-radius:34px 0 0 34px}
+.gallery-main{position:relative;aspect-ratio:16/11;border-radius:26px;overflow:hidden;background:#222}
+.gallery-main img{width:100%;height:100%;object-fit:cover}
+.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);width:45px;height:45px;border-radius:50%;border:0;background:rgba(255,255,255,.88);font-size:1.35rem;font-weight:900}
+.gallery-arrow.prev{left:12px}
+.gallery-arrow.next{right:12px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.65rem;margin-top:.7rem}
+.thumb{border:2px solid transparent;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#222;padding:0}
+.thumb.active{border-color:var(--gold)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.detail-side{padding:2.4rem}
+.detail-side h2{font-size:clamp(1.85rem,3.2vw,3.25rem);font-weight:900;letter-spacing:-.055em;line-height:.98;margin:.65rem 0 .85rem}
+.detail-price{font-size:1.8rem;font-weight:900;margin:1.15rem 0}
+.detail-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.3rem 0}
+.spec{background:#fff;border:1px solid rgba(11,11,12,.07);border-radius:18px;padding:.8rem}
+.spec small{display:block;font-size:.57rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#847D70}
+.spec b{display:block;margin-top:.12rem;font-size:.9rem}
+.detail-actions{display:grid;gap:.7rem;margin-top:1.35rem}
+
+/* FLOAT */
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 16px 42px rgba(31,168,85,.42);transition:.25s}
+.float-wa:hover{transform:scale(1.08)}
+
+/* RESPONSIVE */
+@media(max-width:1120px){
+  .navlinks,.call-mini{display:none}
+  .menu-btn{display:flex}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-aside{display:grid;grid-template-columns:1fr 1fr}
+  .hero-copy{padding-bottom:1rem}
+  .vehicle-grid{grid-template-columns:repeat(2,1fr)}
+  .filters-grid{grid-template-columns:1fr 1fr 1fr}
+  .filters-grid .field:first-child{grid-column:1/-1}
+  .experience-grid,.about-grid,.booking-grid,.contact-grid{grid-template-columns:1fr}
+  .experience-image{min-height:480px}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .detail-grid{grid-template-columns:1fr}
+  .gallery{border-radius:34px 34px 0 0}
+}
+@media(max-width:720px){
+  .navbar{height:76px}
+  .mobile-panel{top:76px}
+  .logo-mark{width:50px;height:50px;flex-basis:50px}
+  .logo-text b{font-size:.85rem}
+  .logo-text span{font-size:.48rem}
+  .nav-actions .btn{display:none}
+  .hero-grid{padding:126px 0 42px}
+  .hero h1{font-size:clamp(3.05rem,16vw,5rem)}
+  .hero-sub{font-size:.98rem}
+  .hero-cta .btn{width:100%}
+  .hero-aside{grid-template-columns:1fr}
+  .sec{padding:78px 0}
+  .sec-head{display:block}
+  .sec-head p{margin-top:1rem}
+  .filters{position:relative;top:auto}
+  .filters-grid{grid-template-columns:1fr}
+  .vehicle-grid{grid-template-columns:1fr}
+  .vehicle-specs{grid-template-columns:repeat(3,1fr)}
+  .experience-image{min-height:390px}
+  .process-grid,.contact-options{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .brand-card{left:14px;bottom:14px}
+  .detail-side{padding:1.5rem}
+  .spec-grid{grid-template-columns:1fr}
+  .thumbs{gap:.4rem}
+}
+@media(max-width:430px){
+  .vehicle-foot{align-items:flex-start;flex-direction:column}
+  .card-actions{width:100%}
+  .card-actions .btn{flex:1}
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap navbar">
+    <a href="#home" class="logo" aria-label="JUSTROYAL AUTOMOBILES Home">
+      <span class="logo-mark"><img src="https://www.designarena.ai/u/b2adab67-ef13-4d02-8995-8096a370337a" alt="JUSTROYAL logo"></span>
+      <span class="logo-text"><b>JUSTROYAL</b><span>Automobiles · Int'l Auto Hub</span></span>
+    </a>
+
+    <nav class="navlinks" aria-label="Main Navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#inventory">Inventory</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="call-mini" href="tel:+2349036496856">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        +234 903 649 6856
+      </a>
+      <a class="btn btn-gold btn-sm" href="#booking">Book Viewing</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a class="navm" href="#home">Home <span>→</span></a>
+  <a class="navm" href="#inventory">Inventory <span>→</span></a>
+  <a class="navm" href="#experience">Experience <span>→</span></a>
+  <a class="navm" href="#about">About <span>→</span></a>
+  <a class="navm" href="#contact">Contact <span>→</span></a>
+  <div class="mobile-cta">
+    <a class="btn btn-gold btn-sm" href="#booking">Book Viewing</a>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-light btn-sm" href="tel:+2349036496856">Call Now</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=90&w=2600&auto=format&fit=crop" alt="Luxury Mercedes-Benz vehicle">
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-kicker"><i></i> RC 8160114 · Licensed Automobile Dealer</div>
+        <h1>
+          <span class="line"><span>Drive</span></span>
+          <span class="line"><span>Like</span></span>
+          <span class="line"><span>Royalty</span></span>
+        </h1>
+        <p class="hero-sub">A refined automobile destination for discerning customers — premium brand-new, foreign-used and locally-used vehicles, curated with care and delivered with excellence.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#inventory">Explore Collection
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="m14 5 7 7-7 7v-4H3v-6h11V5z"/></svg>
+          </a>
+          <a class="btn btn-light" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20I%20would%20like%20premium%20vehicle%20assistance." target="_blank" rel="noopener">Speak to a Concierge</a>
+        </div>
+      </div>
+
+      <div class="hero-aside">
+        <div class="hero-card">
+          <small>Featured marque</small>
+          <h3>Mercedes-Benz · Lexus · Toyota · Range Rover · Ford</h3>
+          <p>Every listed vehicle is presented with its own gallery, key specifications and direct enquiry access.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>3</b><span>Vehicle Classes</span></div>
+          <div class="hero-stat"><b>24/7</b><span>WhatsApp Help</span></div>
+          <div class="hero-stat"><b>RC</b><span>8160114</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue"><i></i> Scroll</div>
+  </section>
+
+  <div class="marquee" aria-label="Brand highlights">
+    <div class="marquee-track">
+      <span>Brand-New Vehicles</span><span>Foreign-Used Vehicles</span><span>Locally-Used Vehicles</span><span>Licensed Dealer</span><span>Registered Business RC 8160114</span><span>Premium Customer Service</span>
+      <span>Brand-New Vehicles</span><span>Foreign-Used Vehicles</span><span>Locally-Used Vehicles</span><span>Licensed Dealer</span><span>Registered Business RC 8160114</span><span>Premium Customer Service</span>
+    </div>
+  </div>
+
+  <section class="sec inventory" id="inventory">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">The Collection</span>
+          <h2 class="sec-title">Curated<br>Inventory</h2>
+        </div>
+        <p>Search our premium selection by manufacturer, condition, availability and budget. Each listing opens into a customer-friendly gallery with instant WhatsApp enquiry.</p>
+      </div>
+
+      <div class="filters reveal">
+        <div class="filters-grid">
+          <div class="field">
+            <label>Search Vehicle</label>
+            <input type="search" id="searchInput" placeholder="Range Rover, Lexus, Mercedes, Camry…">
+          </div>
+          <div class="field">
+            <label>Manufacturer</label>
+            <select id="makeFilter"></select>
+          </div>
+          <div class="field">
+            <label>Condition</label>
+            <select id="conditionFilter">
+              <option value="All">All Conditions</option>
+              <option>Brand-New</option>
+              <option>Foreign-Used</option>
+              <option>Locally-Used</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Availability</label>
+            <select id="statusFilter">
+              <option value="All">All</option>
+              <option>Available</option>
+              <option>Sold</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Budget</label>
+            <select id="priceFilter">
+              <option value="all">Any Price</option>
+              <option value="0-75000000">Under ₦75M</option>
+              <option value="75000000-150000000">₦75M – ₦150M</option>
+              <option value="150000000-250000000">₦150M – ₦250M</option>
+              <option value="250000000-999999999999">₦250M+</option>
+            </select>
+          </div>
+          <button class="btn btn-dark" id="clearBtn" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="inventory-topline">
+        <span id="resultCount">0 Vehicles</span>
+        <span>Prices are indicative until verified by JUSTROYAL</span>
+      </div>
+
+      <div class="vehicle-grid" id="vehicleGrid"></div>
+
+      <div class="empty" id="emptyState">
+        <h3>No matching vehicles found</h3>
+        <p>Tell us exactly what you want and our team will assist personally.</p>
+        <a class="btn btn-wa" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20I%20am%20looking%20for%20a%20specific%20vehicle." target="_blank" rel="noopener">Request a Vehicle</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec experience" id="experience">
+    <div class="wrap experience-grid">
+      <div class="experience-image reveal">
+        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=90&w=1600&auto=format&fit=crop" alt="Luxury car showroom experience">
+        <div class="experience-floating">
+          <b>Concierge-Level Automobile Service</b>
+          <p>From first enquiry to final handover, every touchpoint is designed to feel smooth, informed and premium.</p>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="eyebrow">The JUSTROYAL Experience</span>
+        <h2 class="sec-title">Built Around<br>Your Confidence</h2>
+        <p style="color:rgba(255,255,255,.66);font-weight:500;margin-top:1.2rem;max-width:620px">Buying a vehicle should never feel uncertain. JUSTROYAL AUTOMOBILES combines premium presentation, transparent communication and responsive customer care, so you can choose with clarity.</p>
+
+        <div class="lux-list">
+          <div class="lux-item">
+            <span class="lux-num">01</span>
+            <div><h3>Curated Vehicle Selection</h3><p>We focus on desirable models with strong appeal, clean presentation and customer-ready specifications.</p></div>
+          </div>
+          <div class="lux-item">
+            <span class="lux-num">02</span>
+            <div><h3>Private Inspection Booking</h3><p>Reserve a convenient inspection time and receive direct follow-up from our customer team.</p></div>
+          </div>
+          <div class="lux-item">
+            <span class="lux-num">03</span>
+            <div><h3>Direct WhatsApp Support</h3><p>Ask questions, request more photos, confirm availability or get assistance before visiting.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">How It Works</span>
+          <h2 class="sec-title">A Seamless<br>Path to Ownership</h2>
+        </div>
+        <p>A professional process created for customers who value time, clarity and confidence.</p>
+      </div>
+
+      <div class="process-grid reveal">
+        <div class="process-card">
+          <span>01</span>
+          <h3>Explore</h3>
+          <p>Browse our available vehicles, compare key specifications and view detailed galleries.</p>
+        </div>
+        <div class="process-card">
+          <span>02</span>
+          <h3>Enquire</h3>
+          <p>Contact our team instantly on WhatsApp with a pre-filled message for the vehicle you want.</p>
+        </div>
+        <div class="process-card">
+          <span>03</span>
+          <h3>Inspect</h3>
+          <p>Book a private inspection at a time that suits you and receive confirmation from our team.</p>
+        </div>
+        <div class="process-card">
+          <span>04</span>
+          <h3>Drive</h3>
+          <p>Complete your purchase journey with guidance, documentation support and professional handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy reveal">
+        <span class="eyebrow">About The Brand</span>
+        <h2 class="sec-title">JUSTROYAL<br>International</h2>
+        <p>JUSTROYAL INTERNATIONAL is a registered and licensed automobile dealership focused on premium customer experience. We provide brand-new, foreign-used and locally-used vehicles for customers who expect excellence, discretion and dependable service.</p>
+        <p>Our philosophy is simple: every vehicle should be presented beautifully, every enquiry should be handled promptly, and every customer should feel respected from the first conversation.</p>
+        <div class="quote">“Driven by excellence, committed to your satisfaction.”</div>
+        <div class="pills">
+          <span class="pill"><i>◆</i> RC 8160114</span>
+          <span class="pill"><i>◆</i> Licensed Dealer</span>
+          <span class="pill"><i>◆</i> Brand-New</span>
+          <span class="pill"><i>◆</i> Foreign-Used</span>
+          <span class="pill"><i>◆</i> Locally-Used</span>
+        </div>
+      </div>
+
+      <div class="about-visual reveal">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=90&w=1400&auto=format&fit=crop" alt="Premium performance vehicle">
+        </div>
+        <div class="brand-card">
+          <img src="https://www.designarena.ai/u/b2adab67-ef13-4d02-8995-8096a370337a" alt="JUSTROYAL emblem">
+          <div>
+            <b>JUSTROYAL AUTOMOBILES</b>
+            <span>Int'l Auto Hub · RC 8160114</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec booking" id="booking">
+    <div class="wrap booking-grid">
+      <div class="reveal">
+        <span class="eyebrow">Private Viewing</span>
+        <h2 class="sec-title">Book An<br>Inspection</h2>
+        <p style="color:rgba(255,255,255,.66);font-weight:500;margin-top:1.2rem;max-width:570px">Choose a vehicle, select a preferred time, and our team will confirm your appointment directly. This is the fastest way to experience a JUSTROYAL vehicle in person.</p>
+        <div class="booking-info">
+          <div><i>1</i><p>Select your preferred vehicle from the current inventory.</p></div>
+          <div><i>2</i><p>Submit your name, phone number and ideal inspection time.</p></div>
+          <div><i>3</i><p>Receive confirmation and support from the JUSTROYAL team via WhatsApp.</p></div>
+        </div>
+      </div>
+
+      <div class="booking-card reveal">
+        <form id="bookingForm" novalidate>
+          <h3 style="font-size:1.45rem;margin-bottom:.25rem">Inspection Request</h3>
+          <p style="color:#706A60;font-weight:500;margin-bottom:1.4rem">Complete the form and we will respond promptly.</p>
+          <div class="form-grid">
+            <div class="field full" id="nameField">
+              <label>Full Name *</label>
+              <input id="customerName" type="text" placeholder="Your full name" autocomplete="name">
+              <span class="err">Please enter your full name.</span>
+            </div>
+            <div class="field full" id="phoneField">
+              <label>Phone Number *</label>
+              <input id="customerPhone" type="tel" placeholder="e.g. 0803 000 0000" autocomplete="tel">
+              <span class="err">Please enter a valid phone number.</span>
+            </div>
+            <div class="field full" id="vehicleField">
+              <label>Vehicle *</label>
+              <select id="bookingVehicle">
+                <option value="">Select a vehicle</option>
+              </select>
+              <span class="err">Please choose a vehicle.</span>
+            </div>
+            <div class="field" id="dateField">
+              <label>Date *</label>
+              <input id="bookingDate" type="date">
+              <span class="err">Please select a future date.</span>
+            </div>
+            <div class="field" id="timeField">
+              <label>Time *</label>
+              <select id="bookingTime">
+                <option value="">Select time</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+              </select>
+              <span class="err">Please select a time.</span>
+            </div>
+            <div class="field full">
+              <label>Optional Message</label>
+              <textarea id="bookingMessage" rows="3" placeholder="Any special request?"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-gold" style="width:100%;margin-top:1.25rem" type="submit">Submit Request</button>
+        </form>
+
+        <div class="booking-success" id="bookingSuccess">
+          <div class="success-icon">✓</div>
+          <h3 style="font-size:1.45rem">Request Prepared</h3>
+          <p style="color:#706A60;font-weight:500;margin:.45rem auto 1.2rem;max-width:430px">Your booking details are ready. Continue to WhatsApp so our team can confirm your inspection immediately.</p>
+          <a class="btn btn-wa" id="bookingWa" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+          <button class="btn btn-line" style="margin-top:.7rem" id="anotherBooking" type="button">Book Another</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2 class="sec-title">Speak With<br>JUSTROYAL</h2>
+        </div>
+        <p>For vehicle enquiries, inspection arrangements, availability confirmation or sourcing requests, contact our team directly.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-panel">
+          <span class="eyebrow">Customer Support</span>
+          <h3 class="sec-title" style="font-size:clamp(2rem,4vw,4rem);margin-top:.8rem">We Are Ready<br>To Assist</h3>
+          <div class="contact-options">
+            <a class="contact-tile" href="tel:+2349036496856">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#C7A45D"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <h3>Call</h3>
+              <p>+234 903 649 6856</p>
+            </a>
+            <a class="contact-tile" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#1FA855"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm5.2 14.2c-.22.62-1.28 1.2-1.78 1.25-.46.05-1.04.22-3.5-.73-2.96-1.17-4.85-4.2-5-4.4-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.16.16-.33.34-.14.66.19.33.84 1.39 1.8 2.25 1.24 1.1 2.28 1.44 2.6 1.6.33.15.52.13.71-.08.19-.21.81-.95 1.03-1.28.22-.33.44-.27.74-.16.3.11 1.94.92 2.27 1.08.33.17.55.25.63.39.08.14.08.8-.14 1.42z"/></svg>
+              <h3>WhatsApp</h3>
+              <p>Fastest response channel</p>
+            </a>
+            <a class="contact-tile" href="mailto:justroyalinternational@gmail.com">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#C7A45D"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <h3>Email</h3>
+              <p>justroyalinternational@gmail.com</p>
+            </a>
+            <a class="contact-tile" href="https://www.instagram.com/justroyal.intl?bqrl=MTc0Mmw4Y2V5a3hlOA==" target="_blank" rel="noopener">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C7A45D" stroke-width="2"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#C7A45D" stroke="none"/></svg>
+              <h3>Instagram</h3>
+              <p>@justroyal.intl</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <div class="map-pin">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+          </div>
+          <div>
+            <h3>Showroom Location</h3>
+            <p>For privacy and appointment control, confirmed viewing location details are shared directly with customers after inspection scheduling.</p>
+            <a class="btn btn-dark" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20please%20share%20your%20showroom%20location%20for%20a%20vehicle%20inspection." target="_blank" rel="noopener">Request Location</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://www.designarena.ai/u/b2adab67-ef13-4d02-8995-8096a370337a" alt="JUSTROYAL logo">
+          <div><b>JUSTROYAL AUTOMOBILES</b><span>Justroyal International</span></div>
+        </div>
+        <p style="max-width:390px;font-size:.92rem">Premium automobile dealership for brand-new, foreign-used and locally-used vehicles. Driven by excellence, committed to your satisfaction.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/justroyal.intl?bqrl=MTc0Mmw4Y2V5a3hlOA==" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="#fff" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/share/14yeBFdHsyv/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M13.4 22v-8.2h2.75l.4-3.2H13.4V8.55c0-.93.26-1.56 1.6-1.56h1.7V4.14c-.3-.04-1.3-.13-2.48-.13-2.45 0-4.13 1.5-4.13 4.24v2.35H7.35v3.2h2.74V22h3.3z"/></svg></a>
+          <a href="https://wa.me/2349036496856" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm5.2 14.2c-.22.62-1.28 1.2-1.78 1.25-.46.05-1.04.22-3.5-.73-2.96-1.17-4.85-4.2-5-4.4-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.16.16-.33.34-.14.66.19.33.84 1.39 1.8 2.25 1.24 1.1 2.28 1.44 2.6 1.6.33.15.52.13.71-.08.19-.21.81-.95 1.03-1.28.22-.33.44-.27.74-.16.3.11 1.94.92 2.27 1.08.33.17.55.25.63.39.08.14.08.8-.14 1.42z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#inventory">Inventory</a></li>
+          <li><a href="#experience">Customer Experience</a></li>
+          <li><a href="#booking">Book Inspection</a></li>
+          <li><a href="#about">About JUSTROYAL</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Vehicles</h4>
+        <ul>
+          <li>Brand-New Vehicles</li>
+          <li>Foreign-Used Vehicles</li>
+          <li>Locally-Used Vehicles</li>
+          <li>Luxury SUVs & Sedans</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2349036496856">+234 903 649 6856</a></li>
+          <li><a href="mailto:justroyalinternational@gmail.com">justroyalinternational@gmail.com</a></li>
+          <li>RC 8160114</li>
+          <li>Licensed Automobile Dealer</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> JUSTROYAL INTERNATIONAL · JUSTROYAL AUTOMOBILES. All rights reserved.</span>
+      <span class="serif" style="color:var(--gold)">Experience Royalty.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="vehicleModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Vehicle details">
+    <button class="modal-close" id="modalClose" aria-label="Close details">✕</button>
+    <div class="detail-grid">
+      <div class="gallery">
+        <div class="gallery-main">
+          <img id="modalImage" src="" alt="Selected vehicle">
+          <button class="gallery-arrow prev" id="prevPhoto" aria-label="Previous photo">‹</button>
+          <button class="gallery-arrow next" id="nextPhoto" aria-label="Next photo">›</button>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div class="detail-side">
+        <span class="eyebrow" id="modalMake"></span>
+        <h2 id="modalTitle"></h2>
+        <div class="detail-meta" id="modalTags"></div>
+        <div class="detail-price" id="modalPrice"></div>
+        <p style="color:#675F54;font-weight:500" id="modalDesc"></p>
+        <div class="spec-grid" id="modalSpecs"></div>
+        <div class="detail-actions">
+          <a class="btn btn-wa" id="modalWhatsapp" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          <button class="btn btn-gold" id="modalBook" type="button">Book Inspection</button>
+          <a class="btn btn-line" href="tel:+2349036496856">Call +234 903 649 6856</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a class="float-wa" href="https://wa.me/2349036496856?text=Hello%20JUSTROYAL%20AUTOMOBILES%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="29" height="29" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm5.2 14.2c-.22.62-1.28 1.2-1.78 1.25-.46.05-1.04.22-3.5-.73-2.96-1.17-4.85-4.2-5-4.4-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.16.16-.33.34-.14.66.19.33.84 1.39 1.8 2.25 1.24 1.1 2.28 1.44 2.6 1.6.33.15.52.13.71-.08.19-.21.81-.95 1.03-1.28.22-.33.44-.27.74-.16.3.11 1.94.92 2.27 1.08.33.17.55.25.63.39.08.14.08.8-.14 1.42z"/></svg>
+</a>
+
+<script>
+const WA_NUMBER = "2349036496856";
+const vehicles = [
+  {
+    id:"s580",
+    make:"Mercedes-Benz",
+    model:"S 580 4MATIC",
+    year:2024,
+    condition:"Brand-New",
+    status:"Available",
+    price:218500000,
+    mileage:"12 km",
+    transmission:"Automatic",
+    fuel:"Petrol",
+    engine:"4.0L V8 Biturbo",
+    body:"Luxury Sedan",
+    exterior:"Obsidian Black",
+    interior:"Macchiato Beige",
+    desc:"Flagship executive luxury with refined presence, advanced comfort and effortless power. Presented as a sample premium listing pending final verification.",
+    images:[
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"gle450",
+    make:"Mercedes-Benz",
+    model:"GLE 450 4MATIC",
+    year:2023,
+    condition:"Foreign-Used",
+    status:"Available",
+    price:164000000,
+    mileage:"18,400 km",
+    transmission:"Automatic",
+    fuel:"Petrol",
+    engine:"3.0L I6 Turbo",
+    body:"SUV",
+    exterior:"Polar White",
+    interior:"Black Leather",
+    desc:"A confident luxury SUV with elegant road presence, comfort-focused cabin and everyday versatility.",
+    images:[
+      "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"lx600",
+    make:"Lexus",
+    model:"LX 600 F Sport",
+    year:2024,
+    condition:"Brand-New",
+    status:"Available",
+    price:265000000,
+    mileage:"8 km",
+    transmission:"Automatic",
+    fuel:"Petrol",
+    engine:"3.4L V6 Twin-Turbo",
+    body:"SUV",
+    exterior:"Graphite Black",
+    interior:"Crimson & Black",
+    desc:"A commanding luxury SUV combining prestige, technology and durability for owners who want presence everywhere.",
+    images:[
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"rx350",
+    make:"Lexus",
+    model:"RX 350 Premium",
+    year:2023,
+    condition:"Foreign-Used",
+    status:"Sold",
+    price:118750000,
+    mileage:"21,900 km",
+    transmission:"Automatic",
+    fuel:"Petrol",
+    engine:"2.4L Turbo",
+    body:"SUV",
+    exterior:"Iridium Silver",
+    interior:"Parchment",
+    desc:"A refined luxury crossover known for comfort, reliability and composed driving character.",
+    images:[
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"prado",
+    make:"Toyota",
+    model:"Land Cruiser Prado TX-L",
+    year:2023,
+    condition:"Foreign-Used",
+    status:"Available",
+    price:142000000,
+    mileage:"15,600 km",
+    transmission:"Automatic",
+    fuel:"Diesel",
+    engine:"2.8L Turbo-Diesel",
+    body:"SUV",
+    exterior:"Pearl White",
+    interior:"Black",
+    desc:"A trusted premium SUV with proven strength, comfort and go-anywhere capability.",
+    images:[
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"camry",
+    make:"Toyota",
+    model:"Camry Hybrid XLE",
+    year:2024,
+    condition:"Brand-New",
+    status:"Available",
+    price:68500000,
+    mileage:"5 km",
+    transmission:"CVT",
+    fuel:"Hybrid",
+    engine:"2.5L Hybrid",
+    body:"Sedan",
+    exterior:"Celestite Grey",
+    interior:"Black",
+    desc:"Efficient, modern and comfortable — an excellent executive sedan with hybrid refinement.",
+    images:[
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"autobiography",
+    make:"Range Rover",
+    model:"Autobiography LWB",
+    year:2024,
+    condition:"Brand-New",
+    status:"Available",
+    price:385000000,
+    mileage:"10 km",
+    transmission:"Automatic",
+    fuel:"Petrol",
+    engine:"4.4L V8 Twin-Turbo",
+    body:"SUV",
+    exterior:"Santorini Black",
+    interior:"Caraway & Perlino",
+    desc:"Ultra-premium Range Rover luxury with long-wheelbase presence, serenity and first-class comfort.",
+    images:[
+      "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1563720223185-11003d516935?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=90&w=1600&auto=format&fit=crop"
+    ]
+  },
+  {
+    id:"mustang",
+    make:"Ford",
+    model:"Mustang GT Fastback",
+    year:2022,
+    condition:"Foreign-Used",
+    status:"Available",
+    price:95000000,
+    mileage:"27,400 km",
+    transmission:"Manual",
+    fuel:"Petrol",
+    engine:"5.0L V8",
+    body:"Coupe",
+    exterior:"Race Red",
+    interior:"Ebony",
+    desc:"A performance icon with muscular styling and an engaging V8 driving experience.",
+    images:[
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1533473359337-0135ef1b58bf?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=90&w=1600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=90&w=1600&auto=format&fit=crop"
+    ]
+  }
+];
+
+const $ = id => document.getElementById(id);
+const fmt = n => "₦" + Number(n).toLocaleString("en-NG");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const makeWhatsAppLink = v => {
+  const message = `Hello JUSTROYAL AUTOMOBILES, I am interested in the ${v.year} ${v.make} ${v.model} listed at ${fmt(v.price)}. Please confirm availability and share more details.`;
+  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
+};
+
+let currentVehicle = null;
+let galleryIndex = 0;
+
+function populateFilters(){
+  const makes = ["All", ...new Set(vehicles.map(v => v.make))].sort((a,b) => a === "All" ? -1 : b === "All" ? 1 : a.localeCompare(b));
+  $("makeFilter").innerHTML = makes.map(m => `<option value="${esc(m)}">${m === "All" ? "All Manufacturers" : esc(m)}</option>`).join("");
+}
+
+function vehicleCard(v){
+  return `
+    <article class="vehicle reveal">
+      <div class="vehicle-media">
+        <img src="${esc(v.images[0])}" alt="${esc(v.year + " " + v.make + " " + v.model)}" loading="lazy">
+        <div class="badges">
+          <span class="badge ${v.status === "Sold" ? "sold" : "gold"}">${esc(v.status)}</span>
+          <span class="badge dark">${esc(v.condition)}</span>
+        </div>
+        <div class="vehicle-name">
+          <small>${esc(v.make)}</small>
+          <h3>${esc(v.year + " " + v.model)}</h3>
+        </div>
+      </div>
+      <div class="vehicle-body">
+        <div class="vehicle-specs">
+          <div class="vspec"><small>Mileage</small><b>${esc(v.mileage)}</b></div>
+          <div class="vspec"><small>Trans.</small><b>${esc(v.transmission)}</b></div>
+          <div class="vspec"><small>Fuel</small><b>${esc(v.fuel)}</b></div>
+        </div>
+        <div class="vehicle-foot">
+          <div class="price"><small>Displayed Price</small><b>${fmt(v.price)}</b></div>
+          <div class="card-actions">
+            <a class="icon-circle" href="${makeWhatsAppLink(v)}" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#1FA855"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm5.2 14.2c-.22.62-1.28 1.2-1.78 1.25-.46.05-1.04.22-3.5-.73-2.96-1.17-4.85-4.2-5-4.4-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.16.16-.33.34-.14.66.19.33.84 1.39 1.8 2.25 1.24 1.1 2.28 1.44 2.6 1.6.33.15.52.13.71-.08.19-.21.81-.95 1.03-1.28.22-.33.44-.27.74-.16.3.11 1.94.92 2.27 1.08.33.17.55.25.63.39.08.14.08.8-.14 1.42z"/></svg>
+            </a>
+            <button class="btn btn-dark btn-sm" type="button" onclick="openVehicle('${v.id}')">Details</button>
+          </div>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function filterVehicles(){
+  const q = $("searchInput").value.trim().toLowerCase();
+  const make = $("makeFilter").value;
+  const condition = $("conditionFilter").value;
+  const status = $("statusFilter").value;
+  const price = $("priceFilter").value;
+
+  let filtered = vehicles.filter(v => {
+    const hay = `${v.make} ${v.model} ${v.year} ${v.condition}`.toLowerCase();
+    if(q && !hay.includes(q)) return false;
+    if(make !== "All" && v.make !== make) return false;
+    if(condition !== "All" && v.condition !== condition) return false;
+    if(status !== "All" && v.status !== status) return false;
+    if(price !== "all"){
+      const [min,max] = price.split("-").map(Number);
+      if(v.price < min || v.price > max) return false;
+    }
+    return true;
+  });
+
+  $("vehicleGrid").innerHTML = filtered.map(vehicleCard).join("");
+  $("resultCount").textContent = `${filtered.length} ${filtered.length === 1 ? "Vehicle" : "Vehicles"} Available`;
+  $("emptyState").style.display = filtered.length ? "none" : "block";
+  observeReveals();
+}
+
+function populateBookingVehicles(selectedId = ""){
+  $("bookingVehicle").innerHTML = `<option value="">Select a vehicle</option>` + vehicles
+    .filter(v => v.status === "Available")
+    .map(v => `<option value="${esc(v.id)}" ${v.id === selectedId ? "selected" : ""}>${esc(v.year + " " + v.make + " " + v.model)} — ${fmt(v.price)}</option>`)
+    .join("");
+}
+
+function openVehicle(id){
+  const v = vehicles.find(vehicle => vehicle.id === id);
+  if(!v) return;
+  currentVehicle = v;
+  galleryIndex = 0;
+
+  $("modalMake").textContent = v.make;
+  $("modalTitle").textContent = `${v.year} ${v.make} ${v.model}`;
+  $("modalTags").innerHTML = `<span class="badge ${v.status === "Sold" ? "sold" : "gold"}">${esc(v.status)}</span><span class="badge dark" style="color:#fff">${esc(v.condition)}</span>`;
+  $("modalPrice").textContent = fmt(v.price);
+  $("modalDesc").textContent = v.desc;
+  $("modalWhatsapp").href = makeWhatsAppLink(v);
+  $("modalBook").style.display = v.status === "Sold" ? "none" : "inline-flex";
+  $("modalBook").onclick = () => {
+    closeVehicle();
+    populateBookingVehicles(v.id);
+    document.querySelector("#booking").scrollIntoView({behavior:"smooth"});
+  };
+
+  const specs = [
+    ["Mileage", v.mileage],
+    ["Transmission", v.transmission],
+    ["Fuel Type", v.fuel],
+    ["Engine", v.engine],
+    ["Body", v.body],
+    ["Exterior", v.exterior],
+    ["Interior", v.interior],
+    ["Condition", v.condition]
+  ];
+  $("modalSpecs").innerHTML = specs.map(([k,val]) => `<div class="spec"><small>${esc(k)}</small><b>${esc(val)}</b></div>`).join("");
+
+  renderGallery();
+  $("vehicleModal").classList.add("open");
+  $("vehicleModal").setAttribute("aria-hidden","false");
+  document.body.classList.add("no-scroll");
+}
+
+function renderGallery(){
+  if(!currentVehicle) return;
+  $("modalImage").src = currentVehicle.images[galleryIndex];
+  $("modalImage").alt = `${currentVehicle.year} ${currentVehicle.make} ${currentVehicle.model} photo ${galleryIndex + 1}`;
+  $("thumbs").innerHTML = currentVehicle.images.map((src,i) => `
+    <button class="thumb ${i === galleryIndex ? "active" : ""}" onclick="setGallery(${i})" aria-label="View photo ${i + 1}">
+      <img src="${esc(src)}" alt="" loading="lazy">
+    </button>
+  `).join("");
+}
+
+function setGallery(i){
+  galleryIndex = i;
+  renderGallery();
+}
+
+function moveGallery(step){
+  if(!currentVehicle) return;
+  galleryIndex = (galleryIndex + step + currentVehicle.images.length) % currentVehicle.images.length;
+  renderGallery();
+}
+
+function closeVehicle(){
+  $("vehicleModal").classList.remove("open");
+  $("vehicleModal").setAttribute("aria-hidden","true");
+  document.body.classList.remove("no-scroll");
+}
+
+function markBad(id, bad){
+  $(id).classList.toggle("bad", bad);
+  return !bad;
+}
+
+function setupBooking(){
+  const today = new Date().toISOString().split("T")[0];
+  $("bookingDate").min = today;
+
+  $("bookingForm").addEventListener("submit", e => {
+    e.preventDefault();
+
+    const name = $("customerName").value.trim();
+    const phone = $("customerPhone").value.trim();
+    const vehicleId = $("bookingVehicle").value;
+    const date = $("bookingDate").value;
+    const time = $("bookingTime").value;
+    const message = $("bookingMessage").value.trim();
+    const selected = vehicles.find(v => v.id === vehicleId);
+
+    let ok = true;
+    ok = markBad("nameField", name.length < 3) && ok;
+    ok = markBad("phoneField", phone.replace(/\D/g,"").length < 10) && ok;
+    ok = markBad("vehicleField", !selected) && ok;
+    ok = markBad("dateField", !date || date < today) && ok;
+    ok = markBad("timeField", !time) && ok;
+
+    if(!ok) return;
+
+    const text = `Hello JUSTROYAL AUTOMOBILES, my name is ${name}. I would like to book an inspection for the ${selected.year} ${selected.make} ${selected.model} on ${date} at ${time}. My phone number is ${phone}.${message ? " Note: " + message : ""}`;
+    $("bookingWa").href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+    $("bookingForm").style.display = "none";
+    $("bookingSuccess").style.display = "block";
+  });
+
+  $("anotherBooking").addEventListener("click", () => {
+    $("bookingForm").reset();
+    $("bookingForm").style.display = "block";
+    $("bookingSuccess").style.display = "none";
+    document.querySelectorAll(".field.bad").forEach(f => f.classList.remove("bad"));
+    populateBookingVehicles();
+  });
+}
+
+function observeReveals(){
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll(".reveal:not(.in)").forEach(el => observer.observe(el));
+}
+
+function updateHeader(){
+  $("header").classList.toggle("scrolled", window.scrollY > 48);
+}
+
+function setupNavigation(){
+  const menuBtn = $("menuBtn");
+  const mobilePanel = $("mobilePanel");
+  menuBtn.addEventListener("click", () => {
+    const open = !mobilePanel.classList.contains("open");
+    mobilePanel.classList.toggle("open", open);
+    menuBtn.classList.toggle("open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    $("header").classList.toggle("menu-open", open);
+  });
+
+  document.querySelectorAll("#mobilePanel a").forEach(a => {
+    a.addEventListener("click", () => {
+      mobilePanel.classList.remove("open");
+      menuBtn.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded","false");
+      $("header").classList.remove("menu-open");
+    });
+  });
+
+  const sections = [...document.querySelectorAll("main section[id]")];
+  const navs = [...document.querySelectorAll(".navlinks a")];
+  window.addEventListener("scroll", () => {
+    updateHeader();
+    let active = "home";
+    sections.forEach(sec => {
+      if(window.scrollY >= sec.offsetTop - 150) active = sec.id;
+    });
+    navs.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + active));
+  }, {passive:true});
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  $("year").textContent = new Date().getFullYear();
+  populateFilters();
+  populateBookingVehicles();
+  filterVehicles();
+  setupBooking();
+  setupNavigation();
+  observeReveals();
+  updateHeader();
+
+  ["searchInput","makeFilter","conditionFilter","statusFilter","priceFilter"].forEach(id => {
+    $(id).addEventListener("input", filterVehicles);
+    $(id).addEventListener("change", filterVehicles);
+  });
+
+  $("clearBtn").addEventListener("click", () => {
+    $("searchInput").value = "";
+    $("makeFilter").value = "All";
+    $("conditionFilter").value = "All";
+    $("statusFilter").value = "All";
+    $("priceFilter").value = "all";
+    filterVehicles();
+  });
+
+  $("modalClose").addEventListener("click", closeVehicle);
+  $("vehicleModal").addEventListener("click", e => {
+    if(e.target === $("vehicleModal")) closeVehicle();
+  });
+  $("prevPhoto").addEventListener("click", () => moveGallery(-1));
+  $("nextPhoto").addEventListener("click", () => moveGallery(1));
+
+  document.addEventListener("keydown", e => {
+    if(!$("vehicleModal").classList.contains("open")) return;
+    if(e.key === "Escape") closeVehicle();
+    if(e.key === "ArrowLeft") moveGallery(-1);
+    if(e.key === "ArrowRight") moveGallery(1);
+  });
+});
+</script>
+</body>
+</html>
